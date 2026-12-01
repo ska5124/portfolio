@@ -2917,15 +2917,13 @@
             <div class="tv-screen" id="tvScreen" title="화면 클릭: 현재 작품 보기">
               <!-- 화면 안쪽 영상만 접히고, TV 화면 테두리는 고정 -->
               <div class="tv-display" id="tvDisplay">
-                <!-- 영상 1: MOVV / 아래 src 경로를 원하는 mp4 파일로 교체 -->
-                <video class="tv-video active" src="videos/movv.mp4" muted autoplay loop playsinline
-                  preload="metadata"></video>
-                <!-- 영상 2: 장화홍련 -->
+                <!-- 영상 1: HOEGAARDEN GREEN GRAPE -->
+                <video class="tv-video active" src="videos/hoegaarden.mp4" muted autoplay loop playsinline preload="metadata"></video>
+                <!-- 영상 2: MOVV -->
+                <video class="tv-video" src="videos/movv.mp4" muted loop playsinline preload="none"></video>
+                <!-- 영상 3: 장화홍련 -->
                 <video class="tv-video" src="videos/janghwa.mp4" muted loop playsinline preload="none"></video>
-                <!-- 영상 3: 여름 음료 광고 -->
-                <video class="tv-video" src="videos/summer.mp4" muted loop playsinline preload="none"></video>
-                <div class="tv-fallback" id="tvFallback"><span>CH 01</span><strong>MOVV</strong><small>
-                    HERE</small></div>
+                <div class="tv-fallback" id="tvFallback"><span>CH 01</span><strong>HOEGAARDEN</strong><small>GREEN GRAPE</small></div>
                 <div class="tv-shutter" id="tvShutter"></div>
                 <!-- 채널 변경 시에만 표시되는 아날로그 노이즈 -->
                 <div class="tv-channel-noise" aria-hidden="true"></div>
@@ -2960,28 +2958,25 @@
             <h2>SELECTED<br>WORK<span>.</span></h2>
             <p>SCROLL TO EXPLORE THE WORKS <span>→</span></p>
           </div>
-          <a href="#detail-movv" class="project work-card" data-project="movv">
-            <div class="thumb"><!-- 작품 1 썸네일: MOVV / images/movv.png 교체 --><img src="images/movv.png"
-                alt="MOVV 스마트 캐리어 광고 썸네일"></div>
+          <a href="#detail-hoegaarden" class="project work-card" data-project="hoegaarden">
+            <div class="thumb"><img src="images/hoegaarden.png" alt="호가든 그린그레이프 브랜드 광고 썸네일"></div>
             <div class="project-meta"><span>01 / AI COMMERCIAL</span><span>2026</span></div>
+            <h3>HOEGAARDEN GREEN GRAPE</h3>
+            <p class="work-subtitle">호가든 그린그레이프 브랜드 광고</p>
+          </a>
+          <a href="#detail-movv" class="project work-card" data-project="movv">
+            <div class="thumb"><!-- 작품 2 썸네일: MOVV / images/movv.png 교체 --><img src="images/movv.png"
+                alt="MOVV 스마트 캐리어 광고 썸네일"></div>
+            <div class="project-meta"><span>02 / AI COMMERCIAL</span><span>2026</span></div>
             <h3>MOVV</h3>
             <p class="work-subtitle">스마트 캐리어 브랜드 광고</p>
           </a>
           <a href="#detail-janghwa" class="project work-card" data-project="janghwa">
-            <div class="thumb"><!-- 작품 2 썸네일: 장화홍련 / images/janghwa.png 교체 --><img src="images/janghwa.png"
+            <div class="thumb"><!-- 작품 3 썸네일: 장화홍련 / images/janghwa.png 교체 --><img src="images/janghwa.png"
                 alt="장화홍련 모션 타이틀 썸네일"></div>
-            <div class="project-meta"><span>02 / TITLE SEQUENCE</span><span>2026</span></div>
+            <div class="project-meta"><span>03 / TITLE SEQUENCE</span><span>2026</span></div>
             <h3>장화홍련</h3>
             <p class="work-subtitle">2D 모션그래픽 오프닝 타이틀</p>
-          </a>
-          <a href="#detail-summer" class="project work-card" data-project="summer">
-            <div class="thumb">
-              <!-- 작품 3 썸네일: FILL THE SUMMER / images/summer.png -->
-              <img src="images/summer.png" alt="FILL THE SUMMER 여름 음료 광고 썸네일">
-            </div>
-            <div class="project-meta"><span>03 / AI COMMERCIAL</span><span>2026</span></div>
-            <h3>FILL THE SUMMER</h3>
-            <p class="work-subtitle">청춘 감성 음료 광고</p>
           </a>
           <div class="work-end"><span>END OF SELECTED WORKS</span><strong>03 / 03</strong><span>KEEP SCROLLING ↓</span>
           </div>
@@ -3049,10 +3044,10 @@
         <div class="detail-hero">
           <div class="detail-heading">
             <p class="eyebrow" id="detailKind">SELECTED WORK / 2026</p>
-            <h2 id="detailTitle">MOVV</h2>
-            <p id="detailSubtitle" class="detail-subtitle">스마트 캐리어 브랜드 광고</p>
+            <h2 id="detailTitle">HOEGAARDEN GREEN GRAPE</h2>
+            <p id="detailSubtitle" class="detail-subtitle">호가든 그린그레이프 브랜드 광고</p>
             <!-- 스토리보드 PDF 링크: JavaScript detailData의 storyboard 경로를 작품별로 수정 -->
-            <a id="storyboardLink" class="storyboard-link" href="pdf/movv-storyboard.pdf" >스토리보드 보러가기 <span aria-hidden="true">↗</span></a>
+            <a id="storyboardLink" class="storyboard-link" href="pdf/hoegaarden-storyboard.pdf" >스토리보드 보러가기 <span aria-hidden="true">↗</span></a>
           </div>
           <div class="detail-video-wrap">
             <!-- 작품 상세 영상: JavaScript의 detailData에 있는 video 경로 수정 -->
@@ -3096,7 +3091,7 @@
         <div class="storyboard-modal-bar">
           <span id="storyboardModalTitle">STORYBOARD</span>
           <div class="storyboard-modal-actions">
-            <a id="storyboardOpenExternal" href="pdf/movv-storyboard.pdf" target="_blank" rel="noopener noreferrer">새 탭에서 보기 ↗</a>
+            <a id="storyboardOpenExternal" href="pdf/hoegaarden-storyboard.pdf" target="_blank" rel="noopener noreferrer">새 탭에서 보기 ↗</a>
             <button type="button" id="storyboardModalClose" aria-label="스토리보드 닫기">×</button>
           </div>
         </div>
@@ -3310,25 +3305,25 @@
     // 작품별 상세 설명 수정 위치: description(기획 의도), production(담당 작업), tools(사용 툴)
     const detailData = {
       movv: {
-        title: 'MOVV', subtitle: '스마트 캐리어 브랜드 광고', kind: '01 / AI COMMERCIAL',
+        title: 'MOVV', subtitle: '스마트 캐리어 브랜드 광고', kind: '02 / AI COMMERCIAL',
         video: 'videos/movv1.mp4', storyboard: 'pdf/movv-storyboard.pdf',
         description: 'MOVV는 스마트한 이동 경험을 콘셉트로 기획한 가상의 스마트 캐리어 브랜드입니다.\n\n지문 인식 잠금장치, 무선 충전, 무게 측정, 퀵 포켓 등 제품의 핵심 기능을 직관적으로 전달하고, 실용성과 세련된 디자인을 강조하는 데 중점을 두었습니다.\n\nAI 기반의 제품 및 공간 구현을 통해 자연스러운 사용 장면과 감각적인 제품 연출을 결합한 브랜드 광고 영상을 제작했습니다.',
         production: '콘셉트 기획 및 스토리보드 구성부터 AI 기반 이미지·영상 생성, 모션그래픽 작업, 최종 편집까지 전 제작 과정을 단독으로 수행.',
         tools: 'ChatGPT · Flow · Kling AI · ElevenLabs · Suno · Adobe After Effects · Adobe Premiere Pro'
       },
       janghwa: {
-        title: '장화홍련', subtitle: '2D 모션그래픽 오프닝 타이틀', kind: '02 / TITLE SEQUENCE',
+        title: '장화홍련', subtitle: '2D 모션그래픽 오프닝 타이틀', kind: '03 / TITLE SEQUENCE',
         video: 'videos/janghwa1.mp4', storyboard: 'pdf/janghwa-storyboard.pdf',
         description: '한국 고전 설화 《장화홍련》을 현대적으로 재해석한 가상의 미스터리 사극 드라마를 콘셉트로 제작한 오프닝 타이틀 시퀀스입니다.\n\n두 자매의 비극적인 운명과 감춰진 진실을 중심으로, 서늘하고 몽환적인 분위기 속에 슬픔과 긴장감이 공존하는 드라마를 설정했습니다.\n\n한옥, 연못, 붉은 장미, 붉은 달 등 상징적인 오브젝트와 절제된 색채를 활용하고, 2D 모션그래픽과 카메라 무빙을 통해 드라마의 정서와 서사를 시각적으로 표현했습니다.',
         production: '콘셉트 기획 및 스토리보드 구성부터 AI 기반 이미지 생성, 그래픽 요소 제작, 2D 모션그래픽, 사운드 구성 및 최종 편집까지 전 제작 과정을 단독으로 수행.',
         tools: 'ChatGPT · Adobe Photoshop · Adobe After Effects · Adobe Premiere Pro · Suno · ElevenLabs'
       },
-      summer: {
-        title: 'FILL THE SUMMER', subtitle: '청춘 감성 음료 광고', kind: '03 / AI COMMERCIAL',
-        video: 'videos/summer.mp4', storyboard: 'pdf/summer-storyboard.pdf',
-        description: '청춘의 여름과 목마름을 담은 감각적인 AI 음료 광고.',
-        production: 'AI 영상 제작 · Premiere Pro',
-        tools: 'AI 영상 제작 · Premiere Pro'
+      hoegaarden: {
+        title: 'HOEGAARDEN GREEN GRAPE', subtitle: '호가든 그린그레이프 브랜드 광고', kind: '01 / AI COMMERCIAL',
+        video: 'videos/hoegaarden.mp4', storyboard: 'pdf/hoegaarden-storyboard.pdf',
+        description: '호가든 그린그레이프의 상큼하고 싱그러운 이미지를 일상 속 즐거움과 연결한 AI 기반 브랜드 광고입니다.\n\n‘이미 즐거운 일상에 상큼함을 더한다’라는 콘셉트를 바탕으로 일상과 청포도밭의 이미지를 연결하고, 밝고 자연스러운 색감과 제품 연출을 통해 브랜드의 청량감을 표현했습니다.\n\n교육 과정에서 제작한 비공식 브랜드 광고입니다.',
+        production: '팀 프로젝트 / 기획·연출·제작 총괄. 광고 콘셉트 및 카피 기획, 스토리보드 구성, 비주얼 가이드 설정, AI 이미지·영상 제작 및 최종 편집을 주도했습니다.',
+        tools: 'ChatGPT · Seedance · Adobe Premiere Pro'
       }
     };
 
@@ -3423,8 +3418,8 @@
     const tvDisplay = document.getElementById('tvDisplay');
     const tvFallback = document.getElementById('tvFallback');
     const tvChannel = document.getElementById('tvChannel');
-    const tvNames = ['MOVV', '장화홍련', 'SUMMER'];
-    const tvColors = ['#6b968b', '#835c69', '#729eac'];
+    const tvNames = ['HOEGAARDEN', 'MOVV', '장화홍련'];
+    const tvColors = ['#829b70', '#6b968b', '#835c69'];
     let tvIndex = 0;
     let tvBusy = false;
     // 영상이 실제로 로딩되지 않았을 때만 안내 문구를 표시합니다.
@@ -3441,7 +3436,7 @@
       const active = tvVideos[tvIndex];
       tvChannel.textContent = `CH 0${tvIndex + 1}`;
       tvFallback.style.background = tvColors[tvIndex];
-      tvFallback.innerHTML = `<span>CH 0${tvIndex + 1}</span><strong>${tvNames[tvIndex]}</strong><small></small>`;
+      tvFallback.innerHTML = `<span>CH 0${tvIndex + 1}</span><strong>${tvNames[tvIndex]}</strong><small>${tvIndex === 0 ? 'GREEN GRAPE' : ''}</small>`;
       updateTvFallback();
       active.play().catch(() => { });
     }
@@ -3490,7 +3485,7 @@
     document.getElementById('tvPrev').addEventListener('click', () => changeTvChannel(-1));
     // HOME TV 클릭: CRT 화면 꺼짐 연출 후 상세페이지로 이동 (다른 이동에는 영향 없음)
     tvScreen.addEventListener('click', () => {
-      const keys = ['movv', 'janghwa', 'summer'];
+      const keys = ['hoegaarden', 'movv', 'janghwa'];
       const key = keys[tvIndex];
       if (!key || tvBusy || detailOpen) return;
       tvBusy = true;
